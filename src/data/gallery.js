@@ -1,0 +1,58 @@
+export const galleryImages = [
+  {
+    id: 1,
+    src: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80',
+    alt: 'Candlelit fine-dining interior with warm ambience',
+    caption: 'The Dining Room',
+    span: 'wide',
+  },
+  {
+    id: 2,
+    src: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80',
+    alt: 'Plated gourmet dish with elegant garnish',
+    caption: 'Seasonal Plates',
+    span: 'tall',
+  },
+  {
+    id: 3,
+    src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80',
+    alt: 'Grilled meat over an open flame',
+    caption: 'The Open Fire',
+    span: 'standard',
+  },
+  {
+    id: 4,
+    src: 'https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=900&q=80',
+    alt: 'Chef plating a dish with precision',
+    caption: 'In The Kitchen',
+    span: 'standard',
+  },
+  {
+    id: 5,
+    src: 'https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=80',
+    alt: 'Gourmet dish with fresh herbs and garnish',
+    caption: 'From The Pass',
+    span: 'standard',
+  },
+  {
+    id: 6,
+    src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80',
+    alt: 'Elegant restaurant table setting with wine',
+    caption: 'The Cellar',
+    span: 'wide',
+  },
+  {
+    id: 7,
+    src: 'https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80',
+    alt: 'Wine being poured into a glass',
+    caption: 'Pouring Service',
+    span: 'standard',
+  },
+  {
+    id: 8,
+    src: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80',
+    alt: 'Artfully plated fine dining dessert',
+    caption: 'The Dessert',
+    span: 'standard',
+  },
+];
